@@ -1,0 +1,19 @@
+README.md
+  s_3e2d2bae3f75cc::t_78d08ca8b219b5 4,8-12,16,18-23,25,33-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "1e4df0179b9644a2fa06dae7c9d077110581d7f6",
+  "prompts": {},
+  "sessions": {
+    "s_3e2d2bae3f75cc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ad1d1055-1cac-4598-9edf-18c2f51208ef",
+        "model": "default"
+      },
+      "human_author": "Brian <brianisme62@hotmail.com>"
+    }
+  }
+}
